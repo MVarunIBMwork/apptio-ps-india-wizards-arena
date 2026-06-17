@@ -1,0 +1,10 @@
+# Apptio Cost Allocation Analyzer - Requirements
+# Python 3.8+
+
+# Core data processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel file support
+
+# Optional: Enhanced features
+# markdown>=3.4.0  # If you want to add markdown processing
+# jinja2>=3.1.0    # If you want to use templates for reports
